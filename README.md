@@ -64,5 +64,103 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fazeshift is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Fazeshift provides AI‑driven automation for accounts receivable, using intelligent agents to collect cash, apply payments, resolve disputes and handle exceptions that traditionally require manual effort. The platform offers modules for cash application, AR inbox, collections, and reporting, targeting industries such as field services, staffing, construction, wholesale, logistics, manufacturing, technology and more. Fazeshift emphasizes security with SOC 2 compliance and integrates with ERP and accounting systems to streamline cash flow and improve financial operations.
+
+**Areas:** Company · AI · Finance · Automation · AccountsReceivable · SaaS
+
+## Fazeshift on APIs.io
+
+Everything profiled for Fazeshift is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fazeshift/](https://apis.io/providers/fazeshift/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Fazeshift API](https://apis.io/apis/fazeshift/fazeshift-api/) — API documentation is provided at the Guides page, describing endpoints for cash application, AR inbox, collections, and reporting.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Fazeshift Domain Security](https://apis.io/security/fazeshift/fazeshift-domain-security/)
+- [Fazeshift Trust Center](https://apis.io/security/fazeshift/fazeshift-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Fazeshift Plans Pricing](https://apis.io/plans/fazeshift/fazeshift-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.fazeshift.com/)
+- [Documentation](https://www.fazeshift.com/guides)
+- [Pricing](https://www.fazeshift.com/pricing)
+- [Sign up](https://www.fazeshift.com/partners/register)
+- [Support](https://www.fazeshift.com/help)
+- [Blog](https://www.fazeshift.com/blog)
+- [Security](https://www.fazeshift.com/security)
+- [Compliance](https://www.fazeshift.com/security)
+- [Terms of service](https://www.fazeshift.com/terms-of-use)
+- [Privacy policy](https://www.fazeshift.com/privacy-policy)
+- [Status](https://www.fazeshift.com/status)
+
+## API Evangelist rating
+
+**Kin Score 28.5** — thin · rubric 0.27.0 · scored 2026-12-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 60.5 |
+
+**Agent readiness 21.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fazeshift/](https://apis.io/providers/fazeshift/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fazeshift: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/fazeshift/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
